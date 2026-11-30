@@ -1,0 +1,13 @@
+{
+  "package": "DARK SOULS: REMASTERED",
+  "version": "v1.1.9",
+  "buildId": "450186c9",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
